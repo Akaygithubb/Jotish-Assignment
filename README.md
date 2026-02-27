@@ -1,72 +1,84 @@
-Jotish Frontend Assignment
+🚀 Jotish Frontend Assignment
 
-Welcome to the Jotish Frontend Assignment! This project is built using modern web technologies to create a fully functional, responsive, and visually appealing application.
+Welcome to the Jotish Frontend Assignment! 🎉 This project is built using modern web technologies to create a fully functional, responsive, and visually appealing application.
 
-Project Overview
+📋 Project Overview
 
-This is a React project with TypeScript, Tailwind CSS, and shadcn-ui for styling and UI components. The project is built with Vite as the development server and bundler for a fast and efficient development experience.
+This is a React project with TypeScript, Tailwind CSS, and shadcn-ui for styling and UI components. The project is built with Vite as the development server and bundler, ensuring a fast and efficient development experience.
 
 Technologies Used:
 
-Vite: A fast build tool and development server for modern web projects.
+🛠️ Vite: A fast build tool and development server for modern web projects.
 
-TypeScript: A superset of JavaScript that adds static typing for better development experience.
+🔤 TypeScript: A superset of JavaScript that adds static typing for a better development experience.
 
-React: A JavaScript library for building user interfaces.
+⚛️ React: A JavaScript library for building user interfaces.
 
-shadcn-ui: A modern UI component library for React.
+🎨 shadcn-ui: A modern UI component library for React.
 
-Tailwind CSS: A utility-first CSS framework for building custom designs quickly.
+🧩 Tailwind CSS: A utility-first CSS framework for building custom designs quickly.
 
-Functionalities
+🚀 Functionalities
 
 The Jotish Frontend Assignment consists of four key screens and functionalities:
 
-1. Login Page
+1️⃣ Login Page
 
-Users can log in by entering a username and password.
-
-The correct credentials are:
+Credentials:
 
 Username: testuser
 
 Password: Test123
 
-On successful login, the user is redirected to the List Page.
+Users can log in with the correct credentials, which will redirect them to the List Page on successful login.
 
-2. List Page
+2️⃣ List Page
 
 After successful login, the user is directed to a page where a list of employee data is displayed.
 
-The employee data is fetched from a provided REST API: https://backend.jotish.in/backend_dev/gettabledata.php.
+Data is fetched from the following REST API:
 
-The data is presented in a clean and well-structured layout.
+https://backend.jotish.in/backend_dev/gettabledata.php
 
-3. Details Page
+The employee data is presented in a clean, responsive layout.
 
-When an item from the list is clicked, the user is navigated to a new page that displays detailed information of the selected employee.
+3️⃣ Details Page
 
-The page includes a camera capture button to allow the user to capture a photo.
+Clicking an item from the list will navigate the user to a page that displays detailed information about the selected employee.
 
-Information displayed includes the employee's email, phone number, department, salary, age, and joining date.
+Information displayed:
 
-4. Photo Result Page
+Email 📧
 
-After clicking the camera capture button on the Details Page, the captured photo is displayed on a new page.
+Phone 📱
+
+Department 🏢
+
+Salary 💵
+
+Age 👤
+
+Joining Date 📅
+
+The page also includes a camera capture button for the user to capture a photo.
+
+4️⃣ Photo Result Page
+
+After capturing a photo on the Details Page, the image is displayed on a new page.
 
 Users can save or reset the captured image as needed.
 
 Creative UI Elements:
 
-Bar Graph: A button on the List Page that opens a new screen with a bar graph representing the salaries of the first 10 employees.
+📊 Bar Graph: A button on the List Page opens a new screen with a bar graph representing the salaries of the first 10 employees.
 
-Map: Displays the locations of employees on a map, using their cities from the data.
+🗺️ Map: Displays the locations of employees on a map, using their cities from the employee data.
 
-How to Edit the Code
+🛠️ How to Edit the Code
 
 There are several ways to edit and work with the code:
 
-1. Use Your Preferred IDE
+1️⃣ Use Your Preferred IDE
 
 You can work locally using your own development environment. Follow these steps to get started:
 
@@ -87,7 +99,7 @@ Step 4: Start the Development Server
 Start the development server with auto-reloading and an instant preview:
 
 npm run dev
-2. Edit Directly in GitHub
+2️⃣ Edit Directly in GitHub
 
 If you prefer, you can edit the files directly within GitHub:
 
@@ -97,7 +109,7 @@ Click the "Edit" button (pencil icon) at the top right of the file view.
 
 Make your changes and commit them.
 
-3. Use GitHub Codespaces
+3️⃣ Use GitHub Codespaces
 
 If you prefer working within GitHub, you can use GitHub Codespaces for a fully-featured development environment in the cloud:
 
@@ -111,7 +123,7 @@ Click on "New codespace" to launch a new Codespace environment.
 
 Edit files directly within the Codespace, and commit and push your changes once you're done.
 
-Deployment
+🚀 Deployment
 
 To deploy this project, follow these steps:
 
@@ -119,7 +131,7 @@ Open your project dashboard.
 
 Click on Share and then select Publish to deploy your project.
 
-Custom Domain
+🌐 Custom Domain
 
 You can also connect a custom domain to your project. Here's how:
 
@@ -130,7 +142,7 @@ Click Connect Domain and follow the instructions.
 For more information, visit: Setting up a custom domain
 .
 
-Project Setup
+🧰 Project Setup
 Prerequisites
 
 Before running the project, make sure you have the following installed:
@@ -168,7 +180,7 @@ Running Tests
 If you have any tests set up, you can run them with:
 
 npm test
-Contributing
+🤝 Contributing
 
 We welcome contributions to improve this project! If you'd like to contribute, please follow these steps:
 
@@ -184,7 +196,7 @@ Create a pull request.
 
 Please ensure your code follows the project's coding conventions and includes relevant tests.
 
-License
+📜 License
 
 This project is licensed under the MIT License - see the LICENSE
  file for details.
